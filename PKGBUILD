@@ -3,7 +3,7 @@
 # Contributors: JetBrains s.r.o.
 
 pkgname=jetbrains-toolbox-flatpak
-pkgver=3.9.2
+pkgver=3.10
 pkgrel=1
 
 pkgdesc='JetBrains Toolbox for Linux in Flatpak format'
@@ -37,7 +37,7 @@ noextract=(
     "${_flatpak}"
 )
 
-sha256sums=('bbf76e489c430edf764cc96f76a804d34c2aa9cd6ec08d43d5f4e27f1f42ba43'
+sha256sums=('6d504a8487a1e56f8137d4d56106018dddc8affb163baef1a2042712b26a3ff3'
             '37cd9a5534ea2c807967f124ce31457dd6f1cc05e4d61e7e3694dd7876017d68'
             '59ccb287ef3c792d35b43ec921f6ea315bf56edc14695b5f794b36feab022a8a')
 
